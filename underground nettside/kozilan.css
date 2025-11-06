@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: black;
+    color: white;
+}
+
+#OVERSKRIFT {
+    color: orange;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 50px;
+    margin-top: 20px;
+}
+
+/* Make the header link orange by default and white on hover */
+#OVERSKRIFT a {
+    color: orange;
+    text-decoration: none;
+}
+
+#OVERSKRIFT a:hover {
+    color: white;
+}
+
+#sanger {
+    width: 200px;
+
+}
+#tekst {
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 35px;
+}
